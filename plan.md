@@ -1,3 +1,0 @@
-- [ ] Build a CRUD CLI tool
-- [ ] Build a key-value pair database-like CLI app
-- [ ] Build an HTTP client
